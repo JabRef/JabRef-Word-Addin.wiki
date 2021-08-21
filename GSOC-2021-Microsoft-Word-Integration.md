@@ -1,6 +1,6 @@
-| __Student__            |                        |
+| __Student__            |  [Mohit](https://github.com/mohit038)                      |
 |------------------------|-------------------------------------------|
-| __Organization__       | [JabRef](https://www.jabref.org/)           |
+| __Organization__       | [JabRef](https://www.jabref.org/)|
 | __Primary repository__ | [JabRef Word Addin](https://github.com/JabRef/JabRef-Word-Addin)
 | __Project name__       |  Microsoft Word Integration |
 | __Project mentors__    | [Tobias Diez](https://github.com/tobiasdiez), [Christoph](https://github.com/Siedlerchr), [Jonatan Asketrop](https://github.com/k3KAW8Pnf7mkmdSMPHz27)  |
@@ -13,7 +13,7 @@ That will allow users to speed up the process of referencing when writing, givin
 to quickly and easily insert references from their library directly into their word documents.
 
 ## Features implemented during the GSoC period
-### Insert citation 
+### Insert citations in the document 
 - Click at the end of the sentence or phrase that you want to cite.
 - From the list of citations under the Library tab, select the citations you want to use.
 - As you select the citations, the insert citations button will pop up.
@@ -21,7 +21,7 @@ to quickly and easily insert references from their library directly into their w
 
 ### Edit citation
 - Click on the citation you want to edit in the document.
-- When you click on a citation in the document, all of the references in that citation will be selected in the reference tab.
+- When you click on a citation in the document, all of the references in that citation will be selected in the library tab.
 - Make changes that you want. As you make changes, the save Change button will pop up.
 - Click on the save changes button to update the citation.
 
@@ -33,15 +33,16 @@ to quickly and easily insert references from their library directly into their w
 ### Create bibliography
 - To create bibliographies from all the references in the document, click on the add bib button in the bottom bar
 
-### Data sync
+### Data synchronization
 - JabRef addin always keeps your citations and bibliography data in sync with your jabref library. 
   For example, you made some changes in the JabRef desktop app, then whenever you initialize addin in a document, 
   all citations and bibliography in that document are synced with your jabref library.
 
 
+
 ## Statistics
 
-| __Total commits__ | 170   |
+| __Total commits__ |   15  |
 |-------------------|-------|
 | __Lines added__   | 53900 |
 | __Lines removed__ | 39000 |
