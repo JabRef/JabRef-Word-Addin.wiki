@@ -8,9 +8,7 @@
 | __Status__             | Complete                                  |
 
 ## Project summary
-The primary goal of this project is to integrate jabref with Microsoft word using an office addin. 
-That will allow users to speed up the process of referencing when writing, giving users the tools 
-to quickly and easily insert references from their library directly into their word documents.
+The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document.
 
 ## Features implemented during the GSoC period
 ### Insert citations in the document 
@@ -38,6 +36,10 @@ to quickly and easily insert references from their library directly into their w
   For example, you made some changes in the JabRef desktop app, then whenever you initialize addin in a document, 
   all citations and bibliography in that document are synced with your jabref library.
 
+
+### Commits
+
+All of the commits made by [Mohit](https://github.com/mohit038) in [this repository](https://github.com/JabRef/JabRef-Word-Addin) during the GSoC'21 period was for Google Summer of Code 21. 
 
 
 ## Statistics
