@@ -14,21 +14,21 @@ to quickly and easily insert references from their library directly into their w
 
 ## Features implemented during the GSoC period
 ### Insert citation 
-- Click at the end of the sentence or phrase that you want to cite
-- From the list of citations under the Library tab, select the citation you want to use.
-- As you select the citations, the insert citations button will show up
-- Click on the insert citation button to insert the citation.
+- Click at the end of the sentence or phrase that you want to cite.
+- From the list of citations under the Library tab, select the citations you want to use.
+- As you select the citations, the insert citations button will pop up.
+- Click on the insert citation button to insert the citations.
 
 ### Edit citation
-- Click on the citation you want to edit in the document
-- When you click on a citation in the document, all of the references in that citation will be selected in the reference tab
-- Make changes that you want. As you make changes, the save Change button will pop up
-- Click on the save changes button to update the citation
+- Click on the citation you want to edit in the document.
+- When you click on a citation in the document, all of the references in that citation will be selected in the reference tab.
+- Make changes that you want. As you make changes, the save Change button will pop up.
+- Click on the save changes button to update the citation.
 
 ### Change citation style
-- To change the citation style, select the citation style tab
-- Click on the style you want to use
-- When you change the citation style, all of your citations will be updated automatically
+- To change the citation style, select the citation style tab.
+- Click on the style you want to use.
+- When you change the citation style, all of the citations and bibliography in the document will be updated accordingly.
 
 ### Create bibliography
 - To create bibliographies from all the references in the document, click on the add bib button in the bottom bar
@@ -37,9 +37,6 @@ to quickly and easily insert references from their library directly into their w
 - JabRef addin always keeps your citations and bibliography data in sync with your jabref library. 
   For example, you made some changes in the JabRef desktop app, then whenever you initialize addin in a document, 
   all citations and bibliography in that document are synced with your jabref library.
-
-
-### Out of the project
 
 
 ## Statistics
