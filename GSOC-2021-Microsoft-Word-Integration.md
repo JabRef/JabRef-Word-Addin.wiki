@@ -8,16 +8,16 @@
 | __Status__             | Complete                                  |
 
 ## Project summary
-The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document.
+The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document. 
 
 ## Features implemented during the GSoC period
-- Insert citations
+- Insert citation
 - Edit citation
 - Change citation style
 - Create Bibliography
 - Data synchronization
 
-### Insert citations in the document 
+### Insert citation in the document 
 - To insert a citation in the document, place the cursor at the location where you want the citation to appear.
 - From the list of references under the Library tab, select the reference you want to use.
 - As you select the references, the insert citation button will pop up.
@@ -25,7 +25,7 @@ The primary goal of this project was to create an office addin that would allow 
 
 ### Edit citation
 - To edit a citation, click on the citation you want to edit in the document.
-- When you click on a citation in the document, all of the references in that citation will be selected in the library tab.
+- When you click on a citation, all of the references in that citation will be selected in the library tab.
 - Make changes that you want. As you make changes, the save Change button will pop up.
 - Click on the save changes button to update the citation.
 
@@ -50,12 +50,12 @@ All of the commits made by [Mohit](https://github.com/mohit038) in [this reposit
 ## What's left to do or can be done?
 - JabRef addin currently only supports some of the most common citations. It would be really nice if it supports all of the citation styles.
 - A message interface to show error/success/info messages to the users.
-- Dark mode would also be cool.
+
 
 # Conclusion
 Overall, working on this project was really fun! I’m pretty happy with the outcome and hoping that the community and the users of JabRef will like it.
 
-I’m really thankful to Google and JabRef for providing me with such a great opportunity which helped me grow quite a bit!. And most importantly, greatly thankful to Tobias Diez, Christoph, and Jonatan Asketrop which were my mentors throughout the GSoC period. You were the greatest mentors I could’ve asked for!
+I’m really thankful to Google and JabRef for providing me with such a great opportunity which helped me grow quite a bit!. And most importantly, greatly thankful to Tobias Diez, Christoph, and Jonatan Asketrop who were my mentors throughout the GSoC period. You were the greatest mentors I could’ve asked for!
 
 Since working with the JabRef was great, and now that I’m kind of warmed up working on JabRef addin, my plan is to keep hacking on JabRef addin.
 
