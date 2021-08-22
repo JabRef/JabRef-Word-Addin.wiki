@@ -11,14 +11,20 @@
 The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document.
 
 ## Features implemented during the GSoC period
+- [Insert citations](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#insert-citations-in-the-document)
+- [Edit citation](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#edit-citation)
+- [Change citation style](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#change-citation-style)
+- [Create Bibliography](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#create-bibliography)
+- [Data synchronisation](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#data-synchronization)
+
 ### Insert citations in the document 
-- Click at the end of the sentence or phrase that you want to cite.
-- From the list of citations under the Library tab, select the citations you want to use.
-- As you select the citations, the insert citations button will pop up.
-- Click on the insert citation button to insert the citations.
+- To insert a citation in the document, place the cursor at the location where you want the citation to appear.
+- From the list of references under the Library tab, select the reference you want to use.
+- As you select the references, the insert citation button will pop up.
+- Click on the insert citation button to insert the citation.
 
 ### Edit citation
-- Click on the citation you want to edit in the document.
+- To edit a citation, click on the citation you want to edit in the document.
 - When you click on a citation in the document, all of the references in that citation will be selected in the library tab.
 - Make changes that you want. As you make changes, the save Change button will pop up.
 - Click on the save changes button to update the citation.
@@ -37,9 +43,11 @@ The primary goal of this project was to create an office addin that would allow 
   all citations and bibliography in that document are synced with your jabref library.
 
 
-### Commits
+## Commits
 
 All of the commits made by [Mohit](https://github.com/mohit038) in [this repository](https://github.com/JabRef/JabRef-Word-Addin) during the GSoC'21 period was for Google Summer of Code 21. 
+
+## What's left to do or can be done?
 
 
 ## Statistics
