@@ -67,6 +67,9 @@ https://github.com/JabRef/JabRef-Word-Addin/commits?author=mohit038
 ## Out of the project
   #### [121](https://github.com/JabRef/JabRefOnline/pull/121) Implemented forgot password in jabrefonline
   #### [120](https://github.com/JabRef/JabRefOnline/pull/120) Added Redis to store session Id
+  #### [7523](https://github.com/JabRef/jabref/pull/7523) Fixed click behavior
+  #### [7547](https://github.com/JabRef/jabref/pull/7547) UI improvements
+  #### [7550](https://github.com/JabRef/jabref/issues/7550) UI imporovements
 
 
 # Conclusion
