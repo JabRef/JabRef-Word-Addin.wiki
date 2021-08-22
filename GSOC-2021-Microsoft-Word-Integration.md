@@ -8,14 +8,16 @@
 | __Status__             | Complete                                  |
 
 ## Project summary
-The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document. 
+The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document.
 
-## Features implemented during the GSoC period
-- Insert citation
-- Edit citation
-- Change citation style
-- Create Bibliography
-- Data synchronization
+## My work during the GSoC period
+- Initialized and configured Office Addin project for adhering to best practices (GraphQL, and ESLint/Prettier)
+- Features implemented during the GSoC period
+  - Insert citation
+  - Edit citation
+  - Change citation style
+  - Create Bibliography
+  - Data synchronization
 
 ### Insert citation in the document 
 - To insert a citation in the document, place the cursor at the location where you want the citation to appear.
@@ -43,23 +45,27 @@ The primary goal of this project was to create an office addin that would allow 
   all citations and bibliography in that document are synced with your jabref library.
 
 
-## Commits
-
-All of the commits made by [Mohit](https://github.com/mohit038) in [this repository](https://github.com/JabRef/JabRef-Word-Addin) during the GSoC'21 period was for Google Summer of Code 21. 
-
 ## What's left to do or can be done?
 - JabRef addin currently only supports some of the most common citations. It would be really nice if it supports all of the citation styles.
 - A message interface to show error/success/info messages to the users.
 
 
+## Commits
+
+All of the commits I’ve sent during the GSoC period can be found at:
+https://github.com/JabRef/JabRef-Word-Addin/commits?author=mohit038
+
+## Out of the project
+  #### [121](https://github.com/JabRef/JabRefOnline/pull/121) Implemented forgot password in jabrefonline
+  #### [120](https://github.com/JabRef/JabRefOnline/pull/120) Added Redis to store session Id
+
+
 # Conclusion
 Overall, working on this project was really fun! I’m pretty happy with the outcome and hoping that the community and the users of JabRef will like it.
 
-I’m really thankful to Google and JabRef for providing me with such a great opportunity which helped me grow quite a bit!. And most importantly, greatly thankful to Tobias Diez, Christoph, and Jonatan Asketrop who were my mentors throughout the GSoC period. You were the greatest mentors I could’ve asked for!
+I’m really thankful to Google and JabRef for providing me with such a great opportunity which helped me grow quite a bit!. And most importantly, greatly thankful to Tobias Diez, Christoph, and Jonatan Asketrop, who were my mentors throughout the GSoC period. You were the greatest mentors I could’ve asked for!
 
 Since working with the JabRef was great, and now that I’m kind of warmed up working on JabRef addin, my plan is to keep hacking on JabRef addin.
-
-
 
 
 ## Statistics
