@@ -25,19 +25,28 @@ The primary goal of this project was to create an office addin that would allow 
 - As you select the references, the insert citation button will pop up.
 - Click on the insert citation button to insert the citation.
 
+![insert citation](https://user-images.githubusercontent.com/62339705/130365263-18ae64ea-45b0-4488-88a7-32f51c3cae5b.gif)
+
 ### Edit citation
 - To edit a citation, click on the citation you want to edit in the document.
 - When you click on a citation, all of the references in that citation will be selected in the library tab.
 - Make changes that you want. As you make changes, the save Change button will pop up.
 - Click on the save changes button to update the citation.
 
+![Edit citation](https://user-images.githubusercontent.com/62339705/130365003-99f6ff1e-f861-4a3f-aff6-0e6c56e574ec.gif)
+
 ### Change citation style
 - To change the citation style, select the citation style tab.
 - Click on the style you want to use.
 - When you change the citation style, all of the citations and bibliography in the document will be updated accordingly.
 
+![change citation style](https://user-images.githubusercontent.com/62339705/130365007-ae1a99b5-ea46-467f-9fd2-0d73578c7e49.gif)
+
+
 ### Create bibliography
 - To create bibliographies from all the references in the document, click on the add bib button in the bottom bar
+
+![create bibliography](https://user-images.githubusercontent.com/62339705/130365024-a952bd5f-f0e7-4878-9079-118c92f46bf0.gif)
 
 ### Data synchronization
 - JabRef addin always keeps your citations and bibliography data in sync with your jabref library. 
