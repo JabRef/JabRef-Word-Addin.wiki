@@ -11,11 +11,11 @@
 The primary goal of this project was to create an office addin that would allow JabRef users to insert citations, change citation style, and generate a bibliography without leaving the word document.
 
 ## Features implemented during the GSoC period
-- [Insert citations](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#insert-citations-in-the-document)
-- [Edit citation](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#edit-citation)
-- [Change citation style](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#change-citation-style)
-- [Create Bibliography](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#create-bibliography)
-- [Data synchronisation](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration/_edit#data-synchronization)
+- Insert citations
+- Edit citation
+- Change citation style
+- Create Bibliography
+- Data synchronization
 
 ### Insert citations in the document 
 - To insert a citation in the document, place the cursor at the location where you want the citation to appear.
@@ -48,6 +48,9 @@ The primary goal of this project was to create an office addin that would allow 
 All of the commits made by [Mohit](https://github.com/mohit038) in [this repository](https://github.com/JabRef/JabRef-Word-Addin) during the GSoC'21 period was for Google Summer of Code 21. 
 
 ## What's left to do or can be done?
+- JabRef addin currently only supports some of the most common citations. It would be really nice if it supports all of the citation styles.
+- A message interface to show error/success/info messages to the users.
+- Dark mode would also be cool.
 
 
 ## Statistics
