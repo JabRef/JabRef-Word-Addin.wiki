@@ -52,6 +52,15 @@ All of the commits made by [Mohit](https://github.com/mohit038) in [this reposit
 - A message interface to show error/success/info messages to the users.
 - Dark mode would also be cool.
 
+# Conclusion
+Overall, working on this project was really fun! I’m pretty happy with the outcome and hoping that the community and the users of JabRef will like it.
+
+I’m really thankful to Google and JabRef for providing me with such a great opportunity which helped me grow quite a bit!. And most importantly, greatly thankful to Tobias Diez, Christoph, and Jonatan Asketrop which were my mentors throughout the GSoC period. You were the greatest mentors I could’ve asked for!
+
+Since working with the JabRef was great, and now that I’m kind of warmed up working on JabRef addin, my plan is to keep hacking on JabRef addin.
+
+
+
 
 ## Statistics
 
