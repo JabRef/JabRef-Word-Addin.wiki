@@ -69,7 +69,7 @@ https://github.com/JabRef/JabRef-Word-Addin/commits?author=mohit038
   #### [120](https://github.com/JabRef/JabRefOnline/pull/120) Added Redis to store session Id
   #### [7523](https://github.com/JabRef/jabref/pull/7523) Fixed click behavior
   #### [7547](https://github.com/JabRef/jabref/pull/7547) UI improvements
-  #### [7550](https://github.com/JabRef/jabref/issues/7550) UI imporovements
+  #### [7550](https://github.com/JabRef/jabref/issues/7550) UI improvements
 
 
 # Conclusion
